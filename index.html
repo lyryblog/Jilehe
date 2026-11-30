@@ -1,127 +1,123 @@
-<!DOCTYPE html>
-<!--Copied by Bazhan.Wang,Modify by RuoYu(github.com/lyryblog)-->
+﻿<!DOCTYPE html>
+<!-- Copied by Bazhan.Wang, Modify by RuoYu (github.com/lyryblog) -->
 <head>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <link rel="stylesheet" href="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0,user-scalable=1">
     <link rel="stylesheet" href="css/style.css">
     <title>鸡乐盒 Plus</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0
-        }
-
-        body {
-            background-color: #eee;
-            font-family: 微软雅黑
-        }
-
-        .clearfix:before,
-        .clearfix:after {
-            content: "
-            "
-            ;
-            display: table
-        }
-
-        .clearfix:after {
-            clear: both
-        }
-    </style>
 </head>
-
 <body>
-    <div id="main">
-        <div class="top">
-            <div class="name">鸡乐盒 Plus</div>
-            <div class="bg1"></div>
-            <div class="bg2"></div>
-            <div class="ji "></div>
+
+<div id="app">
+    <!-- ===== 顶部 ===== -->
+    <header class="header">
+        <div class="header-visual">
+            <div class="header-bg1"></div>
+            <div class="header-bg2"></div>
+            <div class="header-ji"></div>
         </div>
-        <div class="ctrl ">
-            <div class="gongneng"><span>音效区域</span>
-                <div class="s">
-                    <div class="s1">开头</div>
-                    <div class="s2">停止</div>
+        <h1 class="header-title">鸡乐盒 Plus</h1>
+    </header>
+
+    <!-- ===== 音效 & 音乐区域 ===== -->
+    <div class="content-sections">
+        <!-- 音效 -->
+        <section class="panel">
+            <div class="panel-header">
+                <h2>音效区域</h2>
+                <div class="panel-controls">
+                    <button class="ctrl-btn" id="restartBtn">↺ 开头</button>
+                    <button class="ctrl-btn" id="stopBtn">■ 停止</button>
                 </div>
             </div>
-            <ul class="jj">
-                <li m="j">鸡</li>
-                <li m="n">你</li>
-                <li m="t">太</li>
-                <li m="m">美</li>
-                <li m="唱">唱</li>
-                <li m="跳">跳</li>
-                <li m="rp">rap</li>
-                <li m="lq">篮球</li>
-                <li m="哇真的是你">真的是你</li>
-                <li m="哎呀">哎呀</li>
-                <li m="哈哈哈">哈哈哈</li>
-                <li m="ma">ma～</li>
-                <li m="mck">music</li>
-                <li m="啊～">啊～</li>
-                <li m="哇呵呵">哇呵呵</li>
-                <li m="喜欢">喜欢</li>
-                <li m="qm">制作人</li>
-                <li m="djh">大家好</li>
-                <li m="ws">我是</li>
-                <li m="坤坤">鲲鲲</li>
-                <li m="ngm">你干嘛~</li>
-                <li m="hh">哈哈</li>
-                <li m="ay">哎哟</li>
-                <li m="nhf">你好烦~</li>
-                <li m="jntm" class="sange">开始吟唱</li>
-                <li m="ngmhhy" class="sange">你干嘛哈哈哟</li>
-                <li m="yhhmgn" class="sange">哟哈哈嘛干你</li>
-   
-              <div class="gongneng"><span>音乐区域</span></div>
-              
-                <li m="esj">二手鸡</li>
-                <li m="rup">rap鸡</li>
-                <li m="djj">DJ鸡</li>
-                <li m="xxj">谢谢鸡</li>
-                <li m="jhj">惊魂鸡</li>
-                <li m="xjj">仙剑鸡</li>
-                <li m="xnj">新年鸡</li>
-                <li m="zdj">战斗鸡</li>
-                <li m="thj">桃花鸡</li>
-                <li m="mrj">某人鸡</li>
-                <li m="jnj">江南鸡</li>
-                <li m="jjj">尖叫鸡</li>
-                <li m="bbj">baby鸡</li>
-                <li m="hxj">欢喜鸡</li>
-                <li m="yyj">耶耶鸡</li>
-                <li m="jtm">鸡太美</li>
-                <li m="大悲鸡">大悲鸡</li>
-                <li m="果宝鸡">果宝鸡</li>
-                <li m="狂放鸡">狂放鸡</li>
-                <li m="起鲲了">起鲲了</li>
-                <li m="青蛙鸡">青蛙鸡</li>
-                <li m="三国鸡">三国鸡</li>
-                <li m="小母鸡">小母鸡</li>
-                <li m="新闻鸡">新闻鸡</li>
-                <li m="印度鸡">印度鸡</li>
-                <li m="各种鸡">各种鸡</li>
-                <li m="卡点鸡">卡点鸡</li>
-                <li m="听鸡话">听鸡话</li>
-                <li m="祝福鸡">祝福鸡</li>
-                <li m="好运鸡">好运鸡</li>
-                <li m="春节鸡">春节鸡</li>
-                <li m="圣诞鸡">圣诞鸡</li>
-            </ul>
-            <div class="help">
-            <div class="title">使用帮助</div>
-                <ul>
-                    <li>音频来自网络，未经原作者授权请勿商用。</li>
-                    <li>代码已在Github开源，<a href="https://github.com/lyryblog/ikun-home">点我跳转</a></li>
-                    <li>点击按钮就会发出只因声。</li>
-                    <li>喜欢的话可以分享给身边的ikun！</li>
-                </ul>
+            <div class="sound-grid">
+                <button class="sound-btn" data-sound="j">鸡</button>
+                <button class="sound-btn" data-sound="n">你</button>
+                <button class="sound-btn" data-sound="t">太</button>
+                <button class="sound-btn" data-sound="m">美</button>
+                <button class="sound-btn" data-sound="ca">唱</button>
+                <button class="sound-btn" data-sound="jump">跳</button>
+                <button class="sound-btn" data-sound="rp">rap</button>
+                <button class="sound-btn" data-sound="lq">篮球</button>
+                <button class="sound-btn" data-sound="mck">music</button>
+                <button class="sound-btn" data-sound="xs">笑死</button>
+                <button class="sound-btn" data-sound="whaha">哇呵呵</button>
+                <button class="sound-btn" data-sound="like">喜欢</button>
+                <button class="sound-btn" data-sound="wzdsn">真的是你</button>
+                <button class="sound-btn" data-sound="aiya">哎呀</button>
+                <button class="sound-btn" data-sound="hahaha">哈哈哈</button>
+                <button class="sound-btn" data-sound="ma">ma～</button>
+                <button class="sound-btn" data-sound="qm">制作人</button>
+                <button class="sound-btn" data-sound="djh">大家好</button>
+                <button class="sound-btn" data-sound="ws">我是</button>
+                <button class="sound-btn" data-sound="kunkun">鲲鲲</button>
+                <button class="sound-btn" data-sound="ngm">你干嘛~</button>
+                <button class="sound-btn" data-sound="hh">哈哈</button>
+                <button class="sound-btn" data-sound="ay">哎哟</button>
+                <button class="sound-btn" data-sound="nhf">你好烦~</button>
+                <button class="sound-btn" data-sound="aa">啊～</button>
+                <button class="sound-btn sange" data-sound="jntm">开始吟唱</button>
+                <button class="sound-btn sange" data-sound="ngmhhy">你干嘛哈哈哟</button>
+                <button class="sound-btn sange" data-sound="yhhmgn">哟哈哈嘛干你</button>
             </div>
-        </div>
+        </section>
+
+        <!-- 音乐 -->
+        <section class="panel">
+            <div class="panel-header">
+                <h2>音乐区域</h2>
+            </div>
+            <div class="sound-grid">
+                <button class="sound-btn" data-sound="esj">二手鸡</button>
+                <button class="sound-btn" data-sound="rup">rap鸡</button>
+                <button class="sound-btn" data-sound="djj">DJ鸡</button>
+                <button class="sound-btn" data-sound="xxj">谢谢鸡</button>
+                <button class="sound-btn" data-sound="jhj">惊魂鸡</button>
+                <button class="sound-btn" data-sound="xjj">仙剑鸡</button>
+                <button class="sound-btn" data-sound="xnj">新年鸡</button>
+                <button class="sound-btn" data-sound="zdj">战斗鸡</button>
+                <button class="sound-btn" data-sound="thj">桃花鸡</button>
+                <button class="sound-btn" data-sound="mrj">某人鸡</button>
+                <button class="sound-btn" data-sound="jnj">江南鸡</button>
+                <button class="sound-btn" data-sound="jjj">尖叫鸡</button>
+                <button class="sound-btn" data-sound="bbj">baby鸡</button>
+                <button class="sound-btn" data-sound="hxj">欢喜鸡</button>
+                <button class="sound-btn" data-sound="yyj">耶耶鸡</button>
+                <button class="sound-btn" data-sound="jtm">鸡太美</button>
+                <button class="sound-btn" data-sound="dbj">大悲鸡</button>
+                <button class="sound-btn" data-sound="gbj">果宝鸡</button>
+                <button class="sound-btn" data-sound="kfj">狂放鸡</button>
+                <button class="sound-btn" data-sound="qkl">起鲲了</button>
+                <button class="sound-btn" data-sound="qwj">青蛙鸡</button>
+                <button class="sound-btn" data-sound="sgj">三国鸡</button>
+                <button class="sound-btn" data-sound="xmj">小母鸡</button>
+                <button class="sound-btn" data-sound="xwj">新闻鸡</button>
+                <button class="sound-btn" data-sound="ydj">印度鸡</button>
+                <button class="sound-btn" data-sound="gzj">各种鸡</button>
+                <button class="sound-btn" data-sound="kdj">卡点鸡</button>
+                <button class="sound-btn" data-sound="lcj">听鸡话</button>
+                <button class="sound-btn" data-sound="zfj">祝福鸡</button>
+                <button class="sound-btn" data-sound="hyj">好运鸡</button>
+                <button class="sound-btn" data-sound="chj">春节鸡</button>
+                <button class="sound-btn" data-sound="sdj">圣诞鸡</button>
+            </div>
+        </section>
     </div>
-    <audio id="audio" src="media/j.mp3" ontrolslist="nodownload" οncοntextmenu="return false" preload="auto"></audio>
-    <script src="js/index.js"></script>
+
+    <!-- ===== 帮助 ===== -->
+    <section class="help">
+        <h3>使用帮助</h3>
+        <ul>
+            <li>音频来自网络，未经原作者授权请勿商用。</li>
+            <li>代码已在 GitHub 开源，<a href="https://github.com/lyryblog/ikun-home" target="_blank">点我跳转</a></li>
+            <li>点击按钮就会发出只因声。</li>
+            <li>喜欢的话可以分享给身边的 ikun！</li>
+        </ul>
+    </section>
+</div>
+
+<audio id="audio" src="media/j.mp3" controlslist="nodownload" oncontextmenu="return false" preload="auto"></audio>
+<script src="js/index.js"></script>
 </body>
+</html>
